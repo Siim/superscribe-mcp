@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "superscribe": {
+      "url": "https://superscribe.io/mcp",
+      "headers": { "x-api-key": "${SUPERSCRIBE_API_KEY}" }
+    }
+  }
+}

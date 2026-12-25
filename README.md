@@ -25,7 +25,9 @@ claude mcp add --transport http superscribe https://superscribe.io/mcp --header 
 
 ### Cursor
 
-In `~/.cursor/mcp.json`, or `.cursor/mcp.json` inside one project:
+This repository is also a Cursor plugin (`.cursor-plugin/plugin.json` and `mcp.json`). The plugin asks for your API key as the variable `SUPERSCRIBE_API_KEY`, and the key is never stored in the repository.
+
+To connect without the plugin, put this in `~/.cursor/mcp.json`, or `.cursor/mcp.json` inside one project:
 
 ```json
 {
@@ -108,6 +110,8 @@ A tool your key may not use is not listed at all, so an assistant with a plain k
 ## Privacy
 
 A key only reaches the recordings of the person who made it. What your assistant reads goes to the company that runs the assistant, under its terms, so think about which client you connect. Delete a key on the [API page](https://superscribe.io/dashboard/api) and it stops working.
+
+[Privacy policy](https://superscribe.io/privacy.html) and [terms](https://superscribe.io/terms.html).
 
 ## More
 

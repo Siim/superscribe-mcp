@@ -1,0 +1,26 @@
+{
+  "name": "superscribe",
+  "displayName": "Superscribe",
+  "version": "1.0.0",
+  "description": "Ask about your business calls and meetings from Cursor. Connects the hosted Superscribe MCP server, which searches the transcripts, summaries and work log in your own Superscribe account. Needs a Superscribe account and API key.",
+  "author": { "name": "Superscribe", "email": "hello@superscribe.io" },
+  "homepage": "https://superscribe.io",
+  "repository": "https://github.com/Siim/superscribe-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "productivity",
+  "keywords": ["mcp", "call-notes", "call-transcription", "meeting-notes", "transcripts", "work-log"],
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "SUPERSCRIBE_API_KEY": {
+        "type": "string",
+        "title": "Superscribe API key",
+        "description": "Your Superscribe API key, starting with ss_. Create one at https://superscribe.io/dashboard/api",
+        "minLength": 1
+      }
+    },
+    "required": ["SUPERSCRIBE_API_KEY"]
+  }
+}
