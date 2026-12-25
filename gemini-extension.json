@@ -1,0 +1,20 @@
+{
+  "name": "superscribe",
+  "version": "1.0.0",
+  "description": "Search your phone call, meeting and dictation transcripts from Gemini CLI.",
+  "mcpServers": {
+    "superscribe": {
+      "type": "http",
+      "url": "https://superscribe.io/mcp",
+      "headers": { "x-api-key": "${SUPERSCRIBE_API_KEY}" }
+    }
+  },
+  "settings": [
+    {
+      "name": "API key",
+      "description": "Your Superscribe API key, starting with ss_. Create one at https://superscribe.io/dashboard/api",
+      "envVar": "SUPERSCRIBE_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

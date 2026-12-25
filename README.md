@@ -51,6 +51,14 @@ url = "https://superscribe.io/mcp"
 x-api-key = "ss_YOUR_KEY"
 ```
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/Siim/superscribe-mcp
+```
+
+It asks for your API key and keeps it in the system keychain.
+
 ### Claude Desktop
 
 The "Add custom connector" dialog cannot carry an API key. Open Settings, Developer, Edit Config, and add this instead. It needs Node.js. Then quit Claude Desktop and open it again.
