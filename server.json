@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Siim/superscribe",
+  "title": "Superscribe",
+  "description": "Search your phone call, meeting and dictation transcripts, and read or edit your work log.",
+  "version": "1.0.0",
+  "websiteUrl": "https://superscribe.io/developers",
+  "repository": { "url": "https://github.com/Siim/superscribe-mcp", "source": "github" },
+  "icons": [{ "src": "https://superscribe.io/logo-glass.svg", "mimeType": "image/svg+xml" }],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://superscribe.io/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "Your Superscribe API key, starting with ss_. Create one at https://superscribe.io/dashboard/api",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
